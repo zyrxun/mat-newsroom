@@ -16,4 +16,4 @@ sent/not-sent tracker, password gate. Zero dependencies, single file.
 ## Storage & auth (DB-ready seams)
 - Data lives behind the `Store` object (localStorage today) — swap it for a DB-backed adapter without touching the UI.
 - The password gate sits behind `Auth` (`CONFIG.gatePassword`, placeholder `mat-officers`) — client-side only until DB-backed sessions land.
-- Self-test: open `?selftest=1` (runs 14 assertions on the markdown renderer, template, and store).
+- Self-test: open `?selftest=1` (runs 18 assertions on the markdown renderer, template, issue numbering, and store).
